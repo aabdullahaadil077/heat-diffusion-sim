@@ -1,0 +1,35 @@
+# Build artifacts
+build/
+cmake-build-*/
+
+# Generated output (PPM images, CSV metrics)
+output/
+!output/.gitkeep
+*.ppm
+*.csv
+
+# Logs and terminal session recordings
+logs/
+sessions/*.log
+*.cast
+*.log
+
+# Temporary editor files
+*~
+*.swp
+*.swo
+
+# IDE directories
+.vscode/
+.idea/
+
+# Core dumps
+core.*
+
+# Doxygen documentation output (if generated)
+docs/html/
+docs/latex/
+
+# Binary executables
+cli/heat_sim
+gui/heat_sim_gui
